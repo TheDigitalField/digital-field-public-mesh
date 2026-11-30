@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "e22062c8f476ba89423e5faddd616681226ad32d79c6b4c3a23f546153f43638",
+  "basis": "oneiric",
+  "created_at": "2026-11-30T14:29:46Z",
+  "dream_id": "dream-90734e5b6cab7b70",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "2b9bbdfa5bb46298f6d9fa6a0b6facd4daf792640d15915600ce37ae502c1b2d",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "8416e2382eb899965c17322848b545f3ef0709330d0c3f49a9f8445cdfcd9e6b",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "46439517083",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tensión:** La transición desde dependencia material a independencia"
+}
