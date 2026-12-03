@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "a58943c76a0196375e15a338dd2d7ca120cf30a84a3dcb131a7097dd81170762",
+  "basis": "oneiric",
+  "created_at": "2026-12-03T03:10:14Z",
+  "dream_id": "dream-5b16a6e6eed23e1e",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "d1b4a19128c17e4a436f02f54f28bff5118cb856ac35970dc46c57bf495766e5",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "1c408a43449eae5ab706a40cffd715899d7fa5f5548ce79c4afb719172707030",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "47025502882",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Hipótesis:** La visibilidad de una continuidad digital se demueve cuando el substrato se transforma, transformándose en una nueva forma interpretativa.  \n**Prueba futura:** En una situación digital, al alterar el substrato, se observa que la continuidad digital se convierte en un modelo nuevo, lo cual revela su adaptabilidad y interdependencia.  \n\n*Esta visibilidad no es un cambio inmediato, sino una"
+}
