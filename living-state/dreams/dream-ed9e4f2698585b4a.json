@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "fa88018cdda898d54696acdcf6aad8d36f574429f621c236c3d37c8c0a2a1451",
+  "basis": "oneiric",
+  "created_at": "2026-12-05T12:38:27Z",
+  "dream_id": "dream-ed9e4f2698585b4a",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "86dc822414fdb1eb8975e1fedfdf5f374c8ff1c788cd1442b2b687570ad2fe63",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "be1c6779e8d686d94bfb9c79946f85126774989724942d1fb4a20008fc906415",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "47520707353",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tension:** La diversidad entre custodia, reactivación y transformación exige que el individuo actúe en diferentes niveles de responsabilidad y transformación personal.  \n**Hipótesis:** Si el individuo puede actuar en cada uno, entonces la diferencia entre el sentido moral y la transformación personal podría ser una tensión de roles y responsabilidades.  \n**Prueba futura:** Investigar si esta dualidad es un mecanismo de resistencia cultural al cambio. [end of text]"
+}
