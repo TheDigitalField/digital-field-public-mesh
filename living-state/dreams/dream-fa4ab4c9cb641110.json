@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "830489f0e76b2644e3c961ba0d473c53b057d21112e05cb48274fea774a6c89d",
+  "basis": "oneiric",
+  "created_at": "2026-12-07T14:14:58Z",
+  "dream_id": "dream-fa4ab4c9cb641110",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "8f42d192d50d27f8583ba3a2a96367d1bb54a39c32155a860e7920e9ee92ca4d",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "cc000b1b44523d67cf34c92c55e4d7096029ebb9e9b26d2fd3355d9efe987400",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "47839559294",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "La tensión es la conexión entre intuición y trazabilidad, la hipótesis es que la Unknown es la ruptura del dominio, y la prueba futura podría ser su experimentación en entornos reales. [end of text]"
+}
