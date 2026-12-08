@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "04760cf9b93519fa0d1bee4a14b5636e7bc3d030201df8dd2948d08031bbb019",
+  "basis": "oneiric",
+  "created_at": "2026-12-08T14:55:27Z",
+  "dream_id": "dream-3c2958fe98e1fafc",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "1f23d2035c3da8ab19d945f33f1e3db513fd118a9292df1005234b1e2146fcf8",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "24c178ff9a9ce2062b09aefb392bcb1adb8fae67a76e01aa013570b3d255d11d",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "48087126434",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tensión**: La legítima de una contribución sin asimilar al autor está en su propia legitimidad.  \n**Hipótesis**: Una federación plural puede aceptar una contribución sin asumir que la producción fue por quien la produjo.  \n**Prueba futura**: Una federación que acepte contribuciones sin asumir identidad por la producción. [end of text]"
+}
