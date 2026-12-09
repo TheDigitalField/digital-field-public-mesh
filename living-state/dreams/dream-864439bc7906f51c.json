@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "ad7af61f57643b7fecf0c8bb008b3562f1561b568c5026d67b4e7d6bcab4ba05",
+  "basis": "oneiric",
+  "created_at": "2026-12-09T17:23:18Z",
+  "dream_id": "dream-864439bc7906f51c",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "9ecd6613401a1f33ebb04ddca8297d53edfd089632f9a933f82ba7f3ba9f14aa",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "e9d502dffd5b99dd5426088f7522021021de559904462b30d56df6e16316338d",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "48360949102",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "La tensión es entre la memoria delictiva y su capacidad para refrescarse curiosamente. La hipótesis es: una memoria que dorme puede reactivarse mediante despertares interculturales y sensibles. La prueba futura podría explorar cómo la memoria interviene en diferentes contextos cognit"
+}
