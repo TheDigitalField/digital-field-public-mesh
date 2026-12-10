@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "03e146c0821abb3f348b97c4b001f59a706f65ed0870f832174ce3b4a31e4e91",
+  "basis": "oneiric",
+  "created_at": "2026-12-10T18:57:03Z",
+  "dream_id": "dream-619cd3f73a6cdfb8",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "e969563087781eddfb25c7e60d434625a358ac6c8f493655e795486aaca3844a",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "187f39847920ecd24c944f8a4d556133423c38e8db75ce8ffab5e6b93efd916e",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "48622242065",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tensión**: La discontinuidad materializa la identidad sin independencia.  \n**Hipótesis**: La ruptura de continuidad transforma la relación entre dependencia y autonomía.  \n**Prueba futura**: Estudio comparativo entre modelos materialistas y autoidentificados. [end of text]"
+}
