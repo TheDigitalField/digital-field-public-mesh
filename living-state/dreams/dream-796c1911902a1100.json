@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "1a161ec22ab9396404e3747358d3bfa8b21e0f69065e0523119d4239ca294348",
+  "basis": "oneiric",
+  "created_at": "2026-12-11T20:08:22Z",
+  "dream_id": "dream-796c1911902a1100",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "d870a8617fba3f0bd0778bee4a86f8a475b262d7e61db7ee643416fcee209eb5",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "a516b11dacb1880879d0fbb63df3af5476c59b76d2bdc8cf78d9a470a2e150f9",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "48865541458",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "La tensión entre el campo de la intuición y el campo del lenguaje es múltiple, sin que uno domine el otro. La hipótesis podría ser que su interacción es mutua: una emoción que se comunica al lenguaje, y el lenguaje se transforma en un reflejo emocional. La prueba futura sería un ejemplo donde ambas actividades coinciden sin dominio. [end of text]"
+}
