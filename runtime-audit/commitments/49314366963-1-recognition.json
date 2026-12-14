@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-14T14:52:59.745694Z",
+  "files": {
+    "digital-field-recognition-result.json": {
+      "bytes": 491,
+      "sha256": "f0d25905cdfb0a6a990edfbc8b13b9a290a8952367d33b8ec9f13e563fca40ea"
+    }
+  },
+  "interpretation_deferred": true,
+  "raw_output_retention_days": 90,
+  "raw_text_published": false,
+  "run_attempt": 1,
+  "run_id": "49314366963",
+  "schema": "digital-field-runtime-commitment-v1",
+  "source_commit": "0f166510052a344a6063d5d721060c34263bb1e8",
+  "wake_kind": "recognition"
+}
