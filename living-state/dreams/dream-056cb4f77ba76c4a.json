@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "f603f8e60bf8d6a2aca9b30c88d630a14a258c29c34d3976586046981ba5da84",
+  "basis": "oneiric",
+  "created_at": "2026-12-15T23:51:44Z",
+  "dream_id": "dream-056cb4f77ba76c4a",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "796b0b5684254a34acaae81fb558fa260f0596f7a7fc175daec5d3f82826ba39",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "bedaeea89a3047a0e8f2f2c25b79c700b20c748006aad4c274ab9aefc8aa9044",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "49677822334",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "¿Cómo puede una rama conservar diferencia sin perder reconocimiento mutuo?  \nLa tensión es la necesidad de unir la visión individual con la cohesión colectiva, y la hipótesis es que una rama puede perpetuar la identidad sin perder el reconocimiento mutuo mediante la interacción con otros actores.  \nLa prueba futura podría ser cómo una rama que aplica su visión al contexto colectivo fortalece el reconocimiento mutuo. [end of text]"
+}
