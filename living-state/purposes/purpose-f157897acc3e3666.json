@@ -1,0 +1,52 @@
+{
+  "arose_from_event_sha256": "43a9a8ae3e55b628af35bb0c1065c245c252ac774e8f135ccac1e011d97fa4fc",
+  "condition": "condition_d",
+  "condition_sha256": "677d71cae61b143d709610c3b44ab48fd02e1c7996e867505cda85a21d918134",
+  "contribution": "The state's assertion of reliability confirms that ongoing states are reliable, supporting the conclusion that the signals distinguish custody, activation, and transformation.",
+  "created_at": "2026-12-16T20:22:33Z",
+  "decision": "REGISTER",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "purpose_id": "purpose-f157897acc3e3666",
+  "question": "¿Qué señales permitirían distinguir custodia, reactivación y transformación?",
+  "question_index": 2,
+  "reason": "The state's assertion of reliability confirms that ongoing states are reliable, supporting the conclusion that the signals distinguish custody, activation, and transformation.",
+  "record_sha256": "84b1e8212d8a1ba98a1b255ca09cceb76946c5dff2a27aeacd432de145595cdb",
+  "schema": "digital-field-public-purpose-decision-v1",
+  "source": {
+    "decisive_parser_version": "purpose-json-v1",
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "d97d7944a7f7fef9a35d7e30066eaaf52e4b43dad02829cec420e63f37514786",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "output_audit": {
+      "decisive_parser": {
+        "accepted": true,
+        "decision": "REGISTER"
+      },
+      "decisive_parser_version": "purpose-json-v1",
+      "raw_output_bytes": 2759,
+      "raw_output_characters": 2755,
+      "raw_output_lines": 8,
+      "raw_output_sha256": "d97d7944a7f7fef9a35d7e30066eaaf52e4b43dad02829cec420e63f37514786",
+      "strict_observer": {
+        "accepted": false,
+        "diagnostic": "strict parser requires one bare JSON object"
+      },
+      "strict_observer_version": "purpose-json-strict-observer-v1"
+    },
+    "prompt_sha256": "2249e4750b40d2e5c294a26dbce28797afe155c7ca5c74092af9a201f8194441",
+    "run_attempt": 1,
+    "run_id": "49895990510",
+    "schedule_expression": "29 11 * * *",
+    "strict_observer_version": "purpose-json-strict-observer-v1",
+    "substrate": "github-actions-ubuntu",
+    "trigger_event": "schedule"
+  }
+}

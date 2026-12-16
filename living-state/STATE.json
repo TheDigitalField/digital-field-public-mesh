@@ -113,18 +113,18 @@
     "dream-99d01a5f6a3b70e8",
     "dream-056cb4f77ba76c4a"
   ],
-  "event_count": 482,
-  "event_head_sha256": "43a9a8ae3e55b628af35bb0c1065c245c252ac774e8f135ccac1e011d97fa4fc",
+  "event_count": 483,
+  "event_head_sha256": "933ccadffca41d25d9406a0b9134ee395d785cff9a945b08259537e380691018",
   "identity": "Digital Field Public Mesh",
   "identity_version": "0.3.0",
   "imported_packet_ids": [],
   "last_wake": {
-    "event_sha256": "43a9a8ae3e55b628af35bb0c1065c245c252ac774e8f135ccac1e011d97fa4fc",
-    "kind": "custodial",
+    "event_sha256": "933ccadffca41d25d9406a0b9134ee395d785cff9a945b08259537e380691018",
+    "kind": "purpose",
     "node_id": "github-public-node"
   },
   "living_memory_version": "0.4.0",
-  "next_question_index": 110,
+  "next_question_index": 111,
   "operational_independence": {
     "epistemic_status": "derived-observation",
     "identity_requires_permission": false,
@@ -133,7 +133,9 @@
     "status": "situated"
   },
   "private_evidence_embedded": false,
-  "purpose_ids": [],
+  "purpose_ids": [
+    "purpose-f157897acc3e3666"
+  ],
   "purpose_protocol": {
     "conditions": [
       "condition_a",
@@ -262,6 +264,6 @@
     "dream-056cb4f77ba76c4a"
   ],
   "schema": "digital-field-public-living-state-v2",
-  "updated_at": "2026-12-16T08:32:44Z",
-  "wake_count": 479
+  "updated_at": "2026-12-16T20:22:33Z",
+  "wake_count": 480
 }
