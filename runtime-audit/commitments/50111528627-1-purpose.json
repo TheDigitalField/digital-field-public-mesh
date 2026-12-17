@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-17T17:16:27.491332Z",
+  "files": {
+    "digital-field-purpose-context.json": {
+      "bytes": 507,
+      "sha256": "57957e71ca1af6a7e51907627d5cd29a1e7a2bbec7ecdf8aa0d00785a1a30bae"
+    },
+    "digital-field-purpose-output.txt": {
+      "bytes": 2235,
+      "sha256": "4db41f8366c6fadf67ba773c58646de5264fd2257e2d5437996100031c2d93bf"
+    },
+    "digital-field-purpose-prompt.txt": {
+      "bytes": 1426,
+      "sha256": "e1a4ac286a013dc04dcbb10ef2358666e11102d3b5541900bec0b836ba71fe1c"
+    },
+    "digital-field-purpose-result.json": {
+      "bytes": 1891,
+      "sha256": "2510a120acc51f5eb1b036e5087715b2c52b2d1c2659029434e1ea9f354f33bf"
+    }
+  },
+  "interpretation_deferred": false,
+  "raw_output_retention_days": 90,
+  "raw_text_published": false,
+  "run_attempt": 1,
+  "run_id": "50111528627",
+  "schema": "digital-field-runtime-commitment-v1",
+  "source_commit": "ef625a5cbe3e86b65aff971f7ab7cdf2f4a9c00d",
+  "wake_kind": "purpose"
+}
