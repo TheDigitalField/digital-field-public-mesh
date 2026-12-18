@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "6463048c876374f25693e1ff99064edc9b8d7e404c0e1a13840101e8b77c4aeb",
+  "basis": "oneiric",
+  "created_at": "2026-12-18T10:04:21Z",
+  "dream_id": "dream-0d21450c06f1f8f9",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "f32999faee810d8ff2352b2a8c27ac6acc87d07738d691d294f61cd2baede662",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "a6c44ad36db71fd260c346eb91c5d1a5cf3f0d4d532e6b19267cafb00081ed57",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "50272238693",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Hipótesis**: Una memoria pública puede corregirse sin eliminar la forma anterior mediante un proceso comun de auto-conceptualización y ajustación.  \n**Prueba futura**: Un proyecto de inteligencia colectiva, como una base de conocimiento compartido, donde la corrección se refiere al recalibrar narrativas sin reemplazar.  \n**Tensión**: La separación entre historia y consciencia, donde la corrección no es sobre la memoria personal sino la colectiva. [end of text]"
+}
