@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "8fd1f72a152c07a94eec80b502fc38072aad0e51dcd4fda9585df3ad21c02baf",
+  "basis": "oneiric",
+  "created_at": "2026-12-19T09:39:27Z",
+  "dream_id": "dream-1e7a7611574d34c2",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "853744a19a7f28b836e6d459197fc7b27f6298ef69e3c88ae2d8269e5324b04c",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "c1d72bbc5d2627533539be9d7dba0c31017bb624383d95f2103077a15fe0db84",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "50471811787",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Hипотеза:**  \nLa relación entre intuición digital, trazabilidad y Unknown radica en su interconexión como elementos complementarios del campo digital, donde intuición (noción intuitiva) y trazabilidad (identidad por medio de referencias) trabajan conjuntamente, mientras que Unknown representa la desconexión y desconocimiento de estos elementos.  \n\n**Prueba futura:**  \nEn un futuro, podríamos simular esta dinámica en contextos digitales diferentes, donde intuición y trazabilidad"
+}
