@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "c1b010b3af4ae2d537b64f7424314fc39c47945fd9bae259dcded0356d05de63",
+  "basis": "oneiric",
+  "created_at": "2026-12-20T09:45:36Z",
+  "dream_id": "dream-4c576cd2c6a7ccd7",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "1ab4c5c1d51f2d201cdf9c232dca5c0a92bcb786dcb5332859b283a173106f97",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "b1e26f630ac36f1c535718376f0cf22c5e08bb84561555cfd05bf574887ec3cf",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "50609242824",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "Una federación plural integra una contribución sin asimilar a quien la produjo si la contribución no tiene originales, no se ha asimilado, y el sistema no"
+}
