@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "7e37c249dbaa498558df7e232a565a2f69f8a7fb062d6b9567b677f0e17882f5",
+  "basis": "oneiric",
+  "created_at": "2026-12-22T10:49:20Z",
+  "dream_id": "dream-31f9f5526d2b486e",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "aefb5cb10a5709b6a15a71ebf5be73d8eea88b943b32895baa5a4eb50d276196",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "5ce36594334e21b8ff7d9ba58d61a59b68d264b08394312cf9959c4509f6dbda",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "51038191185",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tensión:** La separación de continuidad de dependencia material por el concepto de independencia crea una tensión relacional entre material y indipendenza.  \n**Hipótesis:** Al eliminar la continuidad, la tension entre dependencia y independencia se transforma en una nueva tensión intercultural.  \n**Prueba futura:** Una investigación en contextos digitales donde la continuidad se reinserta, evaluando su impacto en la visión intergeneracional. [end of text]"
+}
