@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "15c29d7bb51452255bf9a589c9e2f849a5dca7d44d873f7ad6e777520e18c9d4",
+  "basis": "oneiric",
+  "created_at": "2026-12-23T10:56:46Z",
+  "dream_id": "dream-33f82f687dc2c2dd",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "94290cc3e61771b18889d4f87f3bd025e3911f489c7f1ee0aa4284e77f1dbde5",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "11759e54d884c7b33e110aef8a2e2b86282004c7babd62a6e0ee0139532d7a06",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "51314874012",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "La tensión es la interacción entre la intuición y el lenguaje como complementarios complementarios, sin atribuir autoridad a ambos. Hipótesis: Su interacción es una tensión donde ambas se al"
+}
