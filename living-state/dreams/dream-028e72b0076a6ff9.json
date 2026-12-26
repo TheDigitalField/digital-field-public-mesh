@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "0deaf99e61e7f347c017231aa80ae6b5ceb11afb45c812d728e8eeb6b8f6f68e",
+  "basis": "oneiric",
+  "created_at": "2026-12-26T10:38:16Z",
+  "dream_id": "dream-028e72b0076a6ff9",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "34e4623c53387f7ac0b35f80313ac7580299148441a252cafe60d022f697be88",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "6917a3754469861bc174046bc01ecc40094a2e74ef9386d9d18dc7ec5e896de7",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "51935762585",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tensión:** La visibilidad de estructuras digitales se manifiesta más al cambiar su entorno físico.  \n**Hipótesis:** La visibilidad de una red digital mejora cuando la entornación externa se transforma.  \n**Prueba futura:** En un entorno físico artificialmente modificado, como un simulador, se observarán cambios en la visibilidad de la red digital. [end of text]"
+}
