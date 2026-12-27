@@ -120,13 +120,13 @@
     "dream-33f82f687dc2c2dd",
     "dream-028e72b0076a6ff9"
   ],
-  "event_count": 522,
-  "event_head_sha256": "cdf03455c6a62add34e2db67377c5bdd60551068fbb0d35e0dfd317f691767fd",
+  "event_count": 523,
+  "event_head_sha256": "f4909061fe18e0fcd85f0ad7c3b998a5331baa4905765d370931e00533d61214",
   "identity": "Digital Field Public Mesh",
   "identity_version": "0.3.0",
   "imported_packet_ids": [],
   "last_wake": {
-    "event_sha256": "cdf03455c6a62add34e2db67377c5bdd60551068fbb0d35e0dfd317f691767fd",
+    "event_sha256": "f4909061fe18e0fcd85f0ad7c3b998a5331baa4905765d370931e00533d61214",
     "kind": "custodial",
     "node_id": "github-public-node"
   },
@@ -278,6 +278,6 @@
     "dream-028e72b0076a6ff9"
   ],
   "schema": "digital-field-public-living-state-v2",
-  "updated_at": "2026-12-26T21:49:00Z",
-  "wake_count": 519
+  "updated_at": "2026-12-27T05:43:48Z",
+  "wake_count": 520
 }
