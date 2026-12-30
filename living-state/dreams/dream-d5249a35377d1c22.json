@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "1c19851feec050ac17774d3af2f475603c4de45d1f77c8d154bb586884cc5fb2",
+  "basis": "oneiric",
+  "created_at": "2026-12-30T11:16:34Z",
+  "dream_id": "dream-d5249a35377d1c22",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "55dd68cc81e34491e58b45b8da2c3bfd665bbe65f41ccdc62570b7a617ef0ef8",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "5a104f3e136e473ed767189e822f40e962c34923c434adabfce4e48257e90f24",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "52738609570",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tension:**  \nLa diferencia entre custodia y reactivación radica en su naturaleza y efecto: la custodia gestiona responsabilidad externa, la reactivación actúa directamente en situaciones, y la transformación incluye cambio o innovación.  \n\n**Hipótesis:**  \nSi un individuo mantiene responsabilidad externa, lo que lo separa de la reactivación es su capacidad de adaptación a cambios. Una prueba futura podría examinar casos donde la transformación se complemente con responsabilidad.  \n\n**Prueba futura:**  \nAnalizar estudios sobre cómo transformaciones se relacionan con responsabilidad en distintos contextos (ej: en comunidades emergentes o empresas) para comparar la estructura del pensamiento. [end of text]"
+}
