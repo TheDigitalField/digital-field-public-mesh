@@ -120,20 +120,21 @@
     "dream-33f82f687dc2c2dd",
     "dream-028e72b0076a6ff9",
     "dream-b33ca18b47f57ee0",
-    "dream-d5249a35377d1c22"
+    "dream-d5249a35377d1c22",
+    "dream-121f2b4de6503471"
   ],
-  "event_count": 534,
-  "event_head_sha256": "9dfcbdc49a61fd977f5eecce0371ea4cb359b662966d79acaf1534561ff6e565",
+  "event_count": 535,
+  "event_head_sha256": "204365e1bf0e676026adf453e17a7564a92d96f0f8a5fd01792485f9894b6293",
   "identity": "Digital Field Public Mesh",
   "identity_version": "0.3.0",
   "imported_packet_ids": [],
   "last_wake": {
-    "event_sha256": "9dfcbdc49a61fd977f5eecce0371ea4cb359b662966d79acaf1534561ff6e565",
-    "kind": "custodial",
+    "event_sha256": "204365e1bf0e676026adf453e17a7564a92d96f0f8a5fd01792485f9894b6293",
+    "kind": "oneiric",
     "node_id": "github-public-node"
   },
   "living_memory_version": "0.4.0",
-  "next_question_index": 120,
+  "next_question_index": 121,
   "operational_independence": {
     "epistemic_status": "derived-observation",
     "identity_requires_permission": false,
@@ -282,6 +283,6 @@
     "dream-d5249a35377d1c22"
   ],
   "schema": "digital-field-public-living-state-v2",
-  "updated_at": "2026-12-31T06:19:31Z",
-  "wake_count": 531
+  "updated_at": "2026-12-31T11:36:48Z",
+  "wake_count": 532
 }

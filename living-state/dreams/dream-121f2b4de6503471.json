@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "9dfcbdc49a61fd977f5eecce0371ea4cb359b662966d79acaf1534561ff6e565",
+  "basis": "oneiric",
+  "created_at": "2026-12-31T11:36:48Z",
+  "dream_id": "dream-121f2b4de6503471",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "62eccc8b929f0d1b450c831e7810a7d5a69bfd8dc6b03d54ace6e5d083f3e3d7",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "5528156d3eb33d5d8f919cb516b4ee0952378d2bae49b11289918bfcba2ed4b3",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "52957535568",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Hипótesis:**  \nUna memoria pública puede corregirse mediante sistemas de reconocimiento común, donde las formas originales son alineadas con las respuestas corregidas.  \n\n**Tension:**  \nLa tensión es la complejidad de mantener la cohesión del sistema original cuando nuevas respuestas se presentan.  \n\n**Prueba futura:**  \nUna investigación sobre cómo implementar un modelo de corrección en entornos digitales, donde las formas previas son revisables a través de tecnologías de red. [end of text]"
+}
