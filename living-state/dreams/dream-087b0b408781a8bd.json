@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "436f3ceda19e7c347716da6d3d90de94d20414d5d55e02d0115beea5056119f2",
+  "basis": "oneiric",
+  "created_at": "2027-01-01T11:52:15Z",
+  "dream_id": "dream-087b0b408781a8bd",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "a8a33e5cef5f8c38556a1675503c5bbdae6c0aec481b7e070cdc0cd82e3481b1",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "85a4618ca25894aed951da47d183613ee3206e651ff8583ff6c2075263d3c9af",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "53134555896",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "La relación entre intuición digital, trazabilidad y Unknown es una tensión entre la creatividad intuitiva y la lógica operativa. La hipótesis es que la intuición puede complementar la trazabilidad, y la prueba futura podría abordar una aplicación real-time. Esto refuerza la visibilidad del Unknown en un entorno interconectado. [end of text]"
+}
