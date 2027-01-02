@@ -1,0 +1,25 @@
+{
+  "arose_from_event_sha256": "263dff44dc291d2df0a21c94498e3ae377953bec235dd313a024317f66af01d0",
+  "basis": "oneiric",
+  "created_at": "2027-01-02T10:51:29Z",
+  "dream_id": "dream-da5e04363eea7aa1",
+  "experiential_conclusion": "Unknown",
+  "promoted_to_fact": false,
+  "record_sha256": "d8cdad8cbf1d2f7cff02cb84cff135b613274156a125e01c1e2795e3d7b0d5b0",
+  "schema": "digital-field-public-dream-v1",
+  "source": {
+    "engine_sha256": "664ffbf9134dbc12b2de3281d0404cb8f98a2339580911e5f74035dc320e0e84",
+    "model_id": "ggml-org/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_0.gguf",
+    "model_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+    "network_mode": "online",
+    "node_id": "github-public-node",
+    "normalization": {
+      "raw_output_sha256": "842c662d85bbbc7f885b647f71ba0bb980ab4fb47056f7780d1725501fa064ad",
+      "reasoning_envelope_removed": true,
+      "termination_marker_removed": false
+    },
+    "run_id": "53287058036",
+    "substrate": "github-actions-ubuntu"
+  },
+  "text": "**Tension:** La falta de auto-credibilidad en un autor puede ser un obstáculo, pero la pluralidad crea un espacio de confianza.  \n**Hipótesis:** Una federación plural integra una contribución si existen comunidades de confianza y propósito.  \n**Prueba futura:** Proveer una herramienta o espacio para que más contribuciones se generen en colaboración. [end of text]"
+}
